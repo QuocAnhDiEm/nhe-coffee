@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Order - Nhẹ Coffee </title>
+  <link rel="icon" href="assets/img/coffee-icon.ico">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Nhẹ Coffee </h1>
+    <p class="tagline">Freshly Brewed Happiness Every Day</p>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="menu.html">Menu</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="promotions.html">Promotions</a></li>
+        <li><a href="order.html" class="active">Order</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="map.html">Find Us</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Order Your Favorite Coffee</h2>
+
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Customer Info</legend>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="tel">Phone:</label>
+        <input type="tel" id="tel" name="tel" pattern="[0-9]{10}" required>
+      </fieldset>
+
+      <fieldset>
+        <legend>Order Details</legend>
+        <label for="coffee">Select Coffee:</label>
+        <select id="coffee" name="coffee">
+          <optgroup label="Hot">
+            <option>Espresso</option>
+            <option>Cappuccino</option>
+          </optgroup>
+          <optgroup label="Cold">
+            <option>Iced Latte</option>
+          </optgroup>
+        </select>
+
+        <label>Extras:</label>
+        <input type="checkbox" name="extra" value="milk"> Milk
+        <input type="checkbox" name="extra" value="sugar"> Sugar
+
+        <label>Size:</label>
+        <input type="radio" name="size" value="small" required> Small
+        <input type="radio" name="size" value="large"> Large
+
+        <label for="quantity">Quantity:</label>
+        <input type="number" id="quantity" name="quantity" min="1" max="10" value="1">
+
+        <label for="pickup">Pickup Date:</label>
+        <input type="date" id="pickup" name="pickup">
+
+        <label for="color">Cup Color:</label>
+        <input type="color" id="color" name="color">
+
+        <label for="file">Upload Preference (optional):</label>
+        <input type="file" id="file" name="file">
+
+        <textarea name="notes" rows="3" placeholder="Any special requests?"></textarea>
+
+        <input type="hidden" name="shop" value="Nhẹ Coffee ">
+      </fieldset>
+
+      <input type="submit" value="Submit Order">
+      <input type="reset" value="Reset">
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Nhẹ Coffee | Designed by Vu Huynh Quoc Anh</p>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>
